@@ -13,7 +13,7 @@
   | pageSize | int      | no              | default 10                        |
   | is_active | int      | no              | in 0,1                            |
   | is_member | int      | no              | in 0,1                            |
-  | user_type | str      | no              | character with comma like 1,2,3   |
+  | user_type | string      | no              | character with comma like 1,2,3   |
   | last_login_start_at | datetime | no              | for example : 2019-10-20 20:07:33 |
   | last_login_end_at | datetime     | no              | for example : 2019-10-20 20:07:33 |
 - Headers：
